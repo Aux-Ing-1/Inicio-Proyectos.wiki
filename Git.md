@@ -7,12 +7,23 @@ Clases en video:
 - [2022-1](https://youtu.be/kVkZ8_-Byls)
 - [2021-2](https://youtu.be/aOFO1R6q_Tg)
 
----
+
+## Conceptos
 
 [En proceso. Revisar clase en video mientras tanto.]
 
-## Conceptos
 ## Comandos típicos
+
+[En proceso. Revisar clase en video mientras tanto.]
+
 ## Ignorar archivos
+
+[En proceso. Revisar clase en video mientras tanto.]
+
 ## Fork
+
+[En proceso. Revisar clase en video mientras tanto.]
+
 ## Branches
+
+[En proceso. Revisar clase en video mientras tanto.]

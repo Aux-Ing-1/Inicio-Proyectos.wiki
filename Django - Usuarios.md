@@ -9,15 +9,17 @@ Clases en video:
 - [2022-1](https://youtu.be/_x3TeSAXKSk)
 - [2021-2](https://youtu.be/oKfXpnCbMCk)
 
----
+## Usuarios personalizados
 
 [En proceso. Revisar clase en video mientras tanto.]
 
-## Usuarios personalizados
-
 ## Registro - Signup
 
+[En proceso. Revisar clase en video mientras tanto.]
+
 ## Iniciar/Cerrar Sesión - Log In/Out
+
+[En proceso. Revisar clase en video mientras tanto.]
 
 ## Superuser
 Inicialmente, no tendrán una interfaz para crear usuarios, y tampoco podrán acceder al [[admin|Django - Admin]] para poder crearlos, por lo que será necesario crear un superuser usando la consola:
