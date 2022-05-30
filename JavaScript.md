@@ -22,6 +22,6 @@ Si tienes dudas sobre esto, consulta la guía de [[Inicio Rápido]].
 Cada ejemplo tiene dentro su propio README con instrucciones y explicaciones de cómo funciona.
 - [Requests a Django usando Javascript](https://github.com/Aux-Ing-1/Inicio-Proyectos/tree/master/ejemplos/js_requests). Cómo enviar data desde el cliente/frontend/Javascript hacia el servidor/backend/Django de forma más compleja que los formularios de las auxiliares.
 - [Geolocalización](https://github.com/Aux-Ing-1/Inicio-Proyectos/tree/master/ejemplos/js_geolocation). Cómo solicitar las coordenadas del dispositivo con Javascript y enviarlas al servidor.
-- [Ordenar tablas](https://github.com/Aux-Ing-1/Inicio-Proyectos/tree/master/ejemplos/js_geolocation). Cómo ordenar tablas dinámicamente en el frontend.
+- [Ordenar tablas](https://github.com/Aux-Ing-1/Inicio-Proyectos/tree/master/ejemplos/js_tables). Cómo ordenar tablas dinámicamente en el frontend.
 
 Se irán agregando ejemplos a medida que los vayan requiriendo, así que no tengan miedo de preguntar y pedir ayuda c:

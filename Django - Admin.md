@@ -14,8 +14,8 @@ admin.site.register([NombreModelo])
 ```
 Pueden hacerlo con todas las apps y modelos que estimen necesario.
 
-Para poder ingresar al admin es necesario tener un usuario con permisos de admin. Ver [[Usuarios|Django - Usuarios|Superuser]]
+Para poder ingresar al admin es necesario tener un usuario con permisos de admin. Ver [[Usuarios/Superuser|Django - Usuarios|Superuser]].
 
 Con este usuario podrán ingresar al admin. Desde ahí pueden crear otros usuarios no-admin para testear su página. El admin automáticamente creará formularios para crear o editar sus datos, guiándose por los tipos de Field y parámetros que usaron para definir cada modelo. También aplicará las validaciones necesarias para mantener la integridad de los datos (e.g. si definieron un field con cierto largo, no les dejará ingresar algo más extenso, o si eliminan un dato que es dependencia de otro como llave primaria, les avisará y también borrará el dato dependiente).
 
-> Recuerden que todo esto es local. Cada persona en su computador tendrá sus propios usuarios y data. Por default esto se guarda en db.sqlite3, archivo que idealmente NO deberían subir al repositorio. [[¿Por qué?|Fixtures (Datos de prueba)]]
+> Recuerden que todo esto es local. Cada persona en su computador tendrá sus propios usuarios y data. Por default esto se guarda en db.sqlite3, archivo que idealmente NO deberían subir al repositorio. [[¿Por qué?|Django - Fixtures (Datos de prueba)]].

@@ -18,7 +18,7 @@ Clases en video:
 ## JavaScript
 Es posible manejar programáticamente tanto los formularios simples como los Django Forms usando JavaScript. Esto se puede lograr tanto controlando los formularios como enviando directamente una request personalizada con cualquier información.
 
-Esto se explica más detalladamente en el [ejemplo de requests con JavaScript](https://github.com/Aux-Ing-1/Inicio-Proyectos/ejemplos/js_requests).
+Esto se explica más detalladamente en el [ejemplo de requests con JavaScript](https://github.com/Aux-Ing-1/Inicio-Proyectos/tree/main/ejemplos/js_requests).
 
 ## Token CSRF
 Probablemente en tus formularios has visto que se debe incluir esta línea para que funcione:
@@ -37,4 +37,4 @@ El Cross-Site Request Forgery o CSRF es un tipo de ataque en el que la parte ata
 
 Para evitar esto, cada vez que cargamos una página, Django envía al cliente un token llamado CSRF Token, generado aleatoriamente. Luego, cualquier request que se solicite requerirá que se envíe este mismo token de vuelta, además del token de sesión. De esta forma, se asegura que todas las requests vengan desde el propio sitio y no uno ajeno. Así, se dificulta enormemente que un ataque consiga la sesión y además el token CSRF de un/a usuario/a, dando mayor seguridad de que todas las requests vendrán desde nuestro propio sitio.
 
-Dado todo esto, cada vez que enviamos un form o request es necesario incluir este token. De hecho, al usar `{% csrf_token %}` dentro de un `<form>` en nuestro template, lo que el template hace es agregar un input invisible con `name="csrfmiddlewaretoken"` y `value=<nuestro-token>`, para que se envíe junto con el form, similar a como se muestra en [el ejemplo](https://github.com/Aux-Ing-1/Inicio-Proyectos/ejemplos/js_requests).
+Dado todo esto, cada vez que enviamos un form o request es necesario incluir este token. De hecho, al usar `{% csrf_token %}` dentro de un `<form>` en nuestro template, lo que el template hace es agregar un input invisible con `name="csrfmiddlewaretoken"` y `value=<nuestro-token>`, para que se envíe junto con el form, similar a como se muestra en [el ejemplo](https://github.com/Aux-Ing-1/Inicio-Proyectos/tree/main/ejemplos/js_requests).
