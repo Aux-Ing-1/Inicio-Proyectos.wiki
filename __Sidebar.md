@@ -1,3 +1,4 @@
+- [[Home]]
 - [[Inicio rápido|Inicio Rápido]]
 - [[Inicio rápido (solo comandos)|Inicio Rápido (más rápido)]]
 - [[Git|Git]]
