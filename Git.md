@@ -18,7 +18,7 @@ Clases en video:
 
 ## Ignorar archivos
 
-[En proceso. Revisar clase en video mientras tanto.]
+[En proceso. Esto no está en las clases en video. Pronto lo actualizaremos.]
 
 ## Fork
 
