@@ -109,10 +109,16 @@ Una vez activado, en la ruta que indica tu consola se debería agregar el nombre
 ---
 ### 2.4. Instalar Django en el ambiente
 Teniendo activado el ambiente, podemos usar el _pip_ que viene incluído en él para instalar los paquetes que necesitemos, en particular Django. Para esto, usamos el siguiente comando (Háganlo solo si el ambiente está **activado**, fíjense que salga su nombre entre paréntesis en la ruta):
+
+Actualizamos pip:
+
 ```
-pip install django==3.2.12
+pip install --upgrade pip
 ```
-> ATENCIÓN: A fines de 2021 salió Django 4.0, pero dado que no tenemos 100% claro que sea compatible con el material de este curso, y que sus proyectos son de un tamaño pequeño como para beneficiarse mucho de las últimas actualizaciones, preferimos recomendarles que se mantengan con Django 3.2. De todas formas, si por alguna razón quieren usar la última versión, basta con que borren el `==3.2.12` del comando anterior. En teoría no debería causarles mayores problemas.
+```
+pip install django==4.2
+```
+> ATENCIÓN: A fines de 2021 salió Django 4.0, es por eso que el material del curso todavía está en la versión 3. Sin embargo, esto no debería afectar en el desarrollo de sus proyectos ni la utilidad del material de las clases auxiliares.
 
 Con eso su ambiente ya debiera tener Django y sus dependencias, y podrían empezar a usarlo en su proyecto.
 
@@ -129,12 +135,11 @@ pip freeze > requirements.txt
 Esto creará un archivo con los paquetes instalados, que debería verse más o menos así:
 ```
 [Archivo de ejemplo, el suyo podría ser distinto. ¡No copiar!]
-asgiref==3.5.0
-Django==3.2.12
-pytz==2022.1
-sqlparse==0.4.2
+asgiref==3.6.0
+Django==4.2
+sqlparse==0.4.3
 ```
-**Este archivo SÍ pueden subirlo al repositorio.**
+**Este archivo SÍ pueden (y deben) subirlo al repositorio.**
 
 Luego, cuando alguien descargue el proyecto, **y ya tenga ACTIVADO su ambiente virtual**, en lugar de instalar Django u otras librerías a mano, debe hacer:
 ```
